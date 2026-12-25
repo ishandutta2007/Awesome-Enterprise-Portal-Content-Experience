@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" height="340">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021"/>
+      <stop offset="50%" stop-color="#131b3a"/>
+      <stop offset="100%" stop-color="#1b1440"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#e0e7ff"/>
+      <stop offset="100%" stop-color="#67e8f9"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="340" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="340" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="200" cy="90" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="200;260;200" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="90;120;90" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1000" cy="250" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="1000;940;1000" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="250;210;250" dur="12s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Subtle Animated Edge Pills (outside center text area) -->
+  <g opacity="0.75">
+    <rect x="60" y="42" width="110" height="28" rx="14" fill="#1e293b" stroke="#6366f1" stroke-width="1">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="115" y="60" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#a5b4fc" text-anchor="middle" font-weight="600">DXP</text>
+
+    <rect x="1010" y="48" width="130" height="28" rx="14" fill="#1e293b" stroke="#06b6d4" stroke-width="1">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,6; 0,0" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="1075" y="66" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#67e8f9" text-anchor="middle" font-weight="600">Headless CMS</text>
+
+    <rect x="70" y="268" width="145" height="28" rx="14" fill="#1e293b" stroke="#8b5cf6" stroke-width="1">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,5; 0,0" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="142" y="286" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#c4b5fd" text-anchor="middle" font-weight="600">Enterprise Portal</text>
+
+    <rect x="985" y="266" width="150" height="28" rx="14" fill="#1e293b" stroke="#10b981" stroke-width="1">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="6.5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="1060" y="284" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#6ee7b7" text-anchor="middle" font-weight="600">Omnichannel DAM</text>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Protected Center) -->
+  <g>
+    <text x="600" y="148" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="38" font-weight="800" fill="url(#titleGrad)" text-anchor="middle" letter-spacing="-0.5">
+      Awesome Enterprise Portal &amp; Content Experience
+    </text>
+    <text x="600" y="192" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="400" fill="#cbd5e1" text-anchor="middle">
+      Curated SaaS Digital Experience Platforms (DXP) &amp; Open-Source Headless CMS Ecosystem
+    </text>
+    <line x1="420" y1="220" x2="780" y2="220" stroke="#6366f1" stroke-width="2" stroke-opacity="0.6" stroke-linecap="round"/>
+  </g>
+</svg>
