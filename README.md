@@ -56,78 +56,78 @@ The global **Digital Experience Platform (DXP), Enterprise Portal, and Headless 
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending):
+Sorted by GitHub_Stars (descending):
 
-- **[Immich (`immich-app/immich`)](https://github.com/immich-app/immich)** [![GitHub stars](https://img.shields.io/github/stars/immich-app/immich?style=social&color=white)](https://github.com/immich-app/immich/stargazers)  
+- **[Immich (`immich-app/immich`)](https://github.com/immich-app/immich)** [![GitHub_Stars](https://img.shields.io/github/stars/immich-app/immich?style=social&color=white)](https://github.com/immich-app/immich/stargazers)  
   High-performance self-hosted Digital Asset Management (DAM) and media library platform offering AI visual search, automatic metadata extraction, and multi-resolution asset delivery.
 
-- **[Strapi (`strapi/strapi`)](https://github.com/strapi/strapi)** [![GitHub stars](https://img.shields.io/github/stars/strapi/strapi?style=social&color=white)](https://github.com/strapi/strapi/stargazers)  
+- **[Strapi (`strapi/strapi`)](https://github.com/strapi/strapi)** [![GitHub_Stars](https://img.shields.io/github/stars/strapi/strapi?style=social&color=white)](https://github.com/strapi/strapi/stargazers)  
   Leading open-source headless CMS built with TypeScript and Node.js offering a customizable admin panel, dynamic content-type builder, RBAC permissions, media library, and REST/GraphQL APIs.
 
-- **[Meilisearch (`meilisearch/meilisearch`)](https://github.com/meilisearch/meilisearch)** [![GitHub stars](https://img.shields.io/github/stars/meilisearch/meilisearch?style=social&color=white)](https://github.com/meilisearch/meilisearch/stargazers)  
+- **[Meilisearch (`meilisearch/meilisearch`)](https://github.com/meilisearch/meilisearch)** [![GitHub_Stars](https://img.shields.io/github/stars/meilisearch/meilisearch?style=social&color=white)](https://github.com/meilisearch/meilisearch/stargazers)  
   Lightning-fast, typo-tolerant open-source search engine in Rust powering instant site search and content discovery across enterprise portals and headless CMSs.
 
-- **[Ghost (`TryGhost/Ghost`)](https://github.com/TryGhost/Ghost)** [![GitHub stars](https://img.shields.io/github/stars/TryGhost/Ghost?style=social&color=white)](https://github.com/TryGhost/Ghost/stargazers)  
+- **[Ghost (`TryGhost/Ghost`)](https://github.com/TryGhost/Ghost)** [![GitHub_Stars](https://img.shields.io/github/stars/TryGhost/Ghost?style=social&color=white)](https://github.com/TryGhost/Ghost/stargazers)  
   Fast, modern open-source publishing and content platform built on Node.js offering a clean distraction-free editor, native memberships/newsletters, SEO optimization, and headless Content APIs.
 
-- **[Payload CMS (`payloadcms/payload`)](https://github.com/payloadcms/payload)** [![GitHub stars](https://img.shields.io/github/stars/payloadcms/payload?style=social&color=white)](https://github.com/payloadcms/payload/stargazers)  
+- **[Payload CMS (`payloadcms/payload`)](https://github.com/payloadcms/payload)** [![GitHub_Stars](https://img.shields.io/github/stars/payloadcms/payload?style=social&color=white)](https://github.com/payloadcms/payload/stargazers)  
   Modern, code-first open-source headless CMS and application framework built natively on Next.js, TypeScript, and PostgreSQL/MongoDB featuring live visual preview, lexical rich text, and access control.
 
-- **[Outline (`outline/outline`)](https://github.com/outline/outline)** [![GitHub stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
+- **[Outline (`outline/outline`)](https://github.com/outline/outline)** [![GitHub_Stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
   Modern open-source enterprise knowledge base and internal wiki portal organizing company handbooks, SOPs, and department hubs with SSO authentication and instant search.
 
-- **[Directus (`directus/directus`)](https://github.com/directus/directus)** [![GitHub stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
+- **[Directus (`directus/directus`)](https://github.com/directus/directus)** [![GitHub_Stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
   Versatile open-source composable data and content platform wrapping any SQL database with instant REST/GraphQL APIs, a visual no-code Content Studio, digital asset transformations, and Flows automation.
 
-- **[Nextcloud Hub (`nextcloud/server`)](https://github.com/nextcloud/server)** [![GitHub stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers)  
+- **[Nextcloud Hub (`nextcloud/server`)](https://github.com/nextcloud/server)** [![GitHub_Stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers)  
   Self-hosted open-source digital workplace and SharePoint alternative uniting intranet dashboards, document libraries, Collabora/OnlyOffice co-authoring, Talk video calls, and forms.
 
-- **[Docmost (`docmost/docmost`)](https://github.com/docmost/docmost)** [![GitHub stars](https://img.shields.io/github/stars/docmost/docmost?style=social&color=white)](https://github.com/docmost/docmost/stargazers)  
+- **[Docmost (`docmost/docmost`)](https://github.com/docmost/docmost)** [![GitHub_Stars](https://img.shields.io/github/stars/docmost/docmost?style=social&color=white)](https://github.com/docmost/docmost/stargazers)  
   Open-source collaborative wiki and documentation portal built for teams with real-time rich-text editing, nested spaces, permissions, and diagramming.
 
-- **[WordPress (`WordPress/WordPress`)](https://github.com/WordPress/WordPress)** [![GitHub stars](https://img.shields.io/github/stars/WordPress/WordPress?style=social&color=white)](https://github.com/WordPress/WordPress/stargazers)  
+- **[WordPress (`WordPress/WordPress`)](https://github.com/WordPress/WordPress)** [![GitHub_Stars](https://img.shields.io/github/stars/WordPress/WordPress?style=social&color=white)](https://github.com/WordPress/WordPress/stargazers)  
   World's most ubiquitous open-source CMS powering over 40% of the web with the Gutenberg block editor, Multisite enterprise networks, REST/WPGraphQL APIs, and vast plugin ecosystem.
 
-- **[Wagtail (`wagtail/wagtail`)](https://github.com/wagtail/wagtail)** [![GitHub stars](https://img.shields.io/github/stars/wagtail/wagtail?style=social&color=white)](https://github.com/wagtail/wagtail/stargazers)  
+- **[Wagtail (`wagtail/wagtail`)](https://github.com/wagtail/wagtail)** [![GitHub_Stars](https://img.shields.io/github/stars/wagtail/wagtail?style=social&color=white)](https://github.com/wagtail/wagtail/stargazers)  
   Premier open-source Python/Django CMS trusted by governments, universities, and global enterprises featuring StreamField visual block authoring, multi-site governance, and headless APIs.
 
-- **[BookStack (`BookStackApp/BookStack`)](https://github.com/BookStackApp/BookStack)** [![GitHub stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers)  
+- **[BookStack (`BookStackApp/BookStack`)](https://github.com/BookStackApp/BookStack)** [![GitHub_Stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers)  
   Simple, self-hosted open-source platform for organizing and storing enterprise documentation, SOPs, and internal knowledge bases in a book-like hierarchy.
 
-- **[Puck (`measuredco/puck`)](https://github.com/measuredco/puck)** [![GitHub stars](https://img.shields.io/github/stars/measuredco/puck?style=social&color=white)](https://github.com/measuredco/puck/stargazers)  
+- **[Puck (`measuredco/puck`)](https://github.com/measuredco/puck)** [![GitHub_Stars](https://img.shields.io/github/stars/measuredco/puck?style=social&color=white)](https://github.com/measuredco/puck/stargazers)  
   Modular, open-source visual page editor for React and Next.js enabling content teams to compose pages drag-and-drop using your engineering team's own design-system components.
 
-- **[KeystoneJS (`keystonejs/keystone`)](https://github.com/keystonejs/keystone)** [![GitHub stars](https://img.shields.io/github/stars/keystonejs/keystone?style=social&color=white)](https://github.com/keystonejs/keystone/stargazers)  
+- **[KeystoneJS (`keystonejs/keystone`)](https://github.com/keystonejs/keystone)** [![GitHub_Stars](https://img.shields.io/github/stars/keystonejs/keystone?style=social&color=white)](https://github.com/keystonejs/keystone/stargazers)  
   Flexible, schema-driven open-source headless CMS and GraphQL API engine in TypeScript generating a tailored Admin UI, relational fields, and granular access control from clean code definitions.
 
-- **[Builder.io (`BuilderIO/builder`)](https://github.com/BuilderIO/builder)** [![GitHub stars](https://img.shields.io/github/stars/BuilderIO/builder?style=social&color=white)](https://github.com/BuilderIO/builder/stargazers)  
+- **[Builder.io (`BuilderIO/builder`)](https://github.com/BuilderIO/builder)** [![GitHub_Stars](https://img.shields.io/github/stars/BuilderIO/builder?style=social&color=white)](https://github.com/BuilderIO/builder/stargazers)  
   Open-source visual headless CMS and drag-and-drop page builder for React, Next.js, Qwik, and Astro enabling marketers to build and A/B test pages without developer bottlenecks.
 
-- **[Plasmic (`plasmicapp/plasmic`)](https://github.com/plasmicapp/plasmic)** [![GitHub stars](https://img.shields.io/github/stars/plasmicapp/plasmic?style=social&color=white)](https://github.com/plasmicapp/plasmic/stargazers)  
+- **[Plasmic (`plasmicapp/plasmic`)](https://github.com/plasmicapp/plasmic)** [![GitHub_Stars](https://img.shields.io/github/stars/plasmicapp/plasmic?style=social&color=white)](https://github.com/plasmicapp/plasmic/stargazers)  
   Open-source visual builder and headless CMS for React/Next.js that integrates seamlessly with existing codebases and design systems.
 
-- **[HumHub (`humhub/humhub`)](https://github.com/humhub/humhub)** [![GitHub stars](https://img.shields.io/github/stars/humhub/humhub?style=social&color=white)](https://github.com/humhub/humhub/stargazers)  
+- **[HumHub (`humhub/humhub`)](https://github.com/humhub/humhub)** [![GitHub_Stars](https://img.shields.io/github/stars/humhub/humhub?style=social&color=white)](https://github.com/humhub/humhub/stargazers)  
   Flexible open-source social intranet and enterprise portal software featuring department spaces, activity streams, document sharing, calendars, and SSO/LDAP directory integration.
 
-- **[Umbraco CMS (`umbraco/Umbraco-CMS`)](https://github.com/umbraco/Umbraco-CMS)** [![GitHub stars](https://img.shields.io/github/stars/umbraco/Umbraco-CMS?style=social&color=white)](https://github.com/umbraco/Umbraco-CMS/stargazers)  
+- **[Umbraco CMS (`umbraco/Umbraco-CMS`)](https://github.com/umbraco/Umbraco-CMS)** [![GitHub_Stars](https://img.shields.io/github/stars/umbraco/Umbraco-CMS?style=social&color=white)](https://github.com/umbraco/Umbraco-CMS/stargazers)  
   Leading open-source .NET CMS known for a friendly editorial interface, flexible document-type modeling, Block Grid visual editing, and headless Content Delivery API.
 
-- **[ApostropheCMS (`apostrophecms/apostrophe`)](https://github.com/apostrophecms/apostrophe)** [![GitHub stars](https://img.shields.io/github/stars/apostrophecms/apostrophe?style=social&color=white)](https://github.com/apostrophecms/apostrophe/stargazers)  
+- **[ApostropheCMS (`apostrophecms/apostrophe`)](https://github.com/apostrophecms/apostrophe)** [![GitHub_Stars](https://img.shields.io/github/stars/apostrophecms/apostrophe?style=social&color=white)](https://github.com/apostrophecms/apostrophe/stargazers)  
   Open-source Node.js and Vue/Astro visual website builder and CMS featuring in-context on-page editing, multi-site management, and localization workflows.
 
-- **[Drupal (`drupal/drupal`)](https://github.com/drupal/drupal)** [![GitHub stars](https://img.shields.io/github/stars/drupal/drupal?style=social&color=white)](https://github.com/drupal/drupal/stargazers)  
+- **[Drupal (`drupal/drupal`)](https://github.com/drupal/drupal)** [![GitHub_Stars](https://img.shields.io/github/stars/drupal/drupal?style=social&color=white)](https://github.com/drupal/drupal/stargazers)  
   Enterprise-grade open-source CMS and digital experience framework renowned for complex content modeling, granular role/permission architectures, multilingual localization, and JSON:API/GraphQL support.
 
-- **[Pimcore (`pimcore/pimcore`)](https://github.com/pimcore/pimcore)** [![GitHub stars](https://img.shields.io/github/stars/pimcore/pimcore?style=social&color=white)](https://github.com/pimcore/pimcore/stargazers)  
+- **[Pimcore (`pimcore/pimcore`)](https://github.com/pimcore/pimcore)** [![GitHub_Stars](https://img.shields.io/github/stars/pimcore/pimcore?style=social&color=white)](https://github.com/pimcore/pimcore/stargazers)  
   Comprehensive open-source Digital Experience Platform (DXP), Digital Asset Management (DAM), Product Information Management (PIM), and Master Data Management suite built on Symfony PHP.
 
-- **[Liferay Portal Community Edition (`liferay/liferay-portal`)](https://github.com/liferay/liferay-portal)** [![GitHub stars](https://img.shields.io/github/stars/liferay/liferay-portal?style=social&color=white)](https://github.com/liferay/liferay-portal/stargazers)  
+- **[Liferay Portal Community Edition (`liferay/liferay-portal`)](https://github.com/liferay/liferay-portal)** [![GitHub_Stars](https://img.shields.io/github/stars/liferay/liferay-portal?style=social&color=white)](https://github.com/liferay/liferay-portal/stargazers)  
   Flagship open-source enterprise portal and Digital Experience Platform written in Java offering multi-site management, SSO/LDAP integration, workflow approvals, and modular OSGi portlets.
 
-- **[TYPO3 CMS (`TYPO3/typo3`)](https://github.com/TYPO3/typo3)** [![GitHub stars](https://img.shields.io/github/stars/TYPO3/typo3?style=social&color=white)](https://github.com/TYPO3/typo3/stargazers)  
+- **[TYPO3 CMS (`TYPO3/typo3`)](https://github.com/TYPO3/typo3)** [![GitHub_Stars](https://img.shields.io/github/stars/TYPO3/typo3?style=social&color=white)](https://github.com/TYPO3/typo3/stargazers)  
   Battle-tested, enterprise-focused open-source PHP CMS celebrated across European enterprises and institutions for multi-site trees, granular backend permissions, and native translation workflows.
 
-- **[CrafterCMS (`craftercms/craftercms`)](https://github.com/craftercms/craftercms)** [![GitHub stars](https://img.shields.io/github/stars/craftercms/craftercms?style=social&color=white)](https://github.com/craftercms/craftercms/stargazers)  
+- **[CrafterCMS (`craftercms/craftercms`)](https://github.com/craftercms/craftercms)** [![GitHub_Stars](https://img.shields.io/github/stars/craftercms/craftercms?style=social&color=white)](https://github.com/craftercms/craftercms/stargazers)  
   Git-based, headless + hybrid open-source enterprise CMS written in Java offering in-context visual editing, DevContentOps branching/merging workflows, and high-speed GraphQL/REST delivery.
 
 ---
